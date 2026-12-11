@@ -199,7 +199,7 @@ footer{padding:24px 0 48px;color:var(--muted)}
 
 <section id="s-ai"><div class="wrap">
   <h2>Chat with AI Xin</h2>
-  <p>An AI that talks like me, powered by OpenAI through my own server. No key needed, just type.</p>
+  <p>An AI that talks like me, powered by OpenAI. Just type, no key needed.</p>
   <div class="ai">
     <div class="ai-top"><span>AI Xin</span></div>
     <div class="ai-log" id="ai-log" aria-live="polite"></div>
@@ -303,4 +303,4 @@ function key(k){
     hist.unshift(`${line} = ${fmt(r)}`);hist.length=Math.min(hist.length,5);
     cur=fmt(r);acc=op=null;fresh=true;rh();return show(line+" =");
   }
-  if(op!==null&&!fresh){const r=O[op](acc,parseFloat(cur));if(!isFinite(r))
+  if(op!==null&&!fresh){const r=O[op](acc,parseFloat(cur));if(!isFinite(r))return err();acc=r;cur
